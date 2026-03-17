@@ -39,7 +39,7 @@
 
 ## 🔐 Security
 
-🔒 API keys are not included in this repository.
+API keys are not included in this repository.
 Add your own key locally using `gradle.properties`.
 
 ---
@@ -56,7 +56,7 @@ Add your own key locally using `gradle.properties`.
 ## 👩‍💻 Author
 
 **Pallavi Kumari**
-🚀 Android Developer | AI Enthusiast
+ Android Developer | AI Enthusiast
 
 ---
 

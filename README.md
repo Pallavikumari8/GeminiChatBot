@@ -1,6 +1,6 @@
 # 🤖 Gemini ChatBot Android App
 
-🚀 An AI-powered chatbot Android application built using **Kotlin** and **Retrofit**, integrated with **Google Gemini API** to generate intelligent responses in real time.
+An AI-powered chatbot Android application built using **Kotlin** and **Retrofit**, integrated with **Google Gemini API** to generate intelligent responses in real time.
 
 ---
 

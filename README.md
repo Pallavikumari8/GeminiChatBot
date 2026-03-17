@@ -6,11 +6,7 @@ An AI-powered chatbot Android application built using **Kotlin** and **Retrofit*
 
 ## 🌟 Features
 
-✨ Real-time AI chat responses
-⚡ Fast API integration using Retrofit
-🎨 Clean and user-friendly UI
-🔒 Secure API key handling
-📱 Smooth chat scrolling experience
+Real-time AI chat responses Fast API integration using Retrofit Clean and user-friendly UI Secure API key handling Smooth chat scrolling experience
 
 ---
 
@@ -46,10 +42,10 @@ Add your own key locally using `gradle.properties`.
 
 ## 🚀 Future Improvements
 
-* 🤖 ChatGPT-like UI
-* 💾 Chat history storage
-* 🎤 Voice input support
-* ☁️ Firebase backend integration
+* ChatGPT-like UI
+* Chat history storage
+* Voice input support
+* Firebase backend integration
 
 ---
 
